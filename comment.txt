@@ -1,0 +1,2 @@
+1- Se ha creado el branch Suma para iniciar
+    la configuracion inicial de la calculadora.
